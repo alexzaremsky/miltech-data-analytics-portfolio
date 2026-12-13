@@ -4,6 +4,10 @@
 > *Portfolio of practical data analytics cases developed within the MilTech & DefTech Data Analytics Program (Choice31 x IAMPM).*  
 > **Author:** Alex Zaremsky ([LinkedIn](https://www.linkedin.com/in/alexander-zaremsky/) | [GitHub](https://github.com/alexzaremsky))
 
+[![MilTech Data Analytics Certificate — Choice31](certificate-miltech-data-analytics.png)](https://app.academyocean.com/verify/gqeKY7ArYNuaYDPj)
+
+*Certificate of Completion — MilTech Data Analytics (Choice31 Online University, November 13, 2026) · [Verify Credential](https://app.academyocean.com/verify/gqeKY7ArYNuaYDPj)*
+
 ---
 
 ## 🧭 Practical Portfolio Cases
